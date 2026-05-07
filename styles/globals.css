@@ -1,101 +1,37 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap");
 @import "tailwindcss";
-
-@font-face {
-  font-display: swap;
-  font-family: 'OpenAI Sans';
-  font-style: normal;
-  font-weight: 400;
-  src: url('https://cdn.openai.com/common/fonts/openai-sans/OpenAISans-Regular.woff2')
-    format('woff2');
-}
-
-@font-face {
-  font-display: swap;
-  font-family: 'OpenAI Sans';
-  font-style: italic;
-  font-weight: 400;
-  src: url('https://cdn.openai.com/common/fonts/openai-sans/OpenAISans-RegularItalic.woff2')
-    format('woff2');
-}
-
-@font-face {
-  font-display: swap;
-  font-family: 'OpenAI Sans';
-  font-style: normal;
-  font-weight: 500;
-  src: url('https://cdn.openai.com/common/fonts/openai-sans/OpenAISans-Medium.woff2')
-    format('woff2');
-}
-
-@font-face {
-  font-display: swap;
-  font-family: 'OpenAI Sans';
-  font-style: italic;
-  font-weight: 500;
-  src: url('https://cdn.openai.com/common/fonts/openai-sans/OpenAISans-MediumItalic.woff2')
-    format('woff2');
-}
-
-@font-face {
-  font-display: swap;
-  font-family: 'OpenAI Sans';
-  font-style: normal;
-  font-weight: 600;
-  src: url('https://cdn.openai.com/common/fonts/openai-sans/OpenAISans-Semibold.woff2')
-    format('woff2');
-}
-
-@font-face {
-  font-display: swap;
-  font-family: 'OpenAI Sans';
-  font-style: italic;
-  font-weight: 600;
-  src: url('https://cdn.openai.com/common/fonts/openai-sans/OpenAISans-SemiboldItalic.woff2')
-    format('woff2');
-}
-
-@font-face {
-  font-display: swap;
-  font-family: 'OpenAI Sans';
-  font-style: normal;
-  font-weight: 700;
-  src: url('https://cdn.openai.com/common/fonts/openai-sans/OpenAISans-Bold.woff2')
-    format('woff2');
-}
-
-@font-face {
-  font-display: swap;
-  font-family: 'OpenAI Sans';
-  font-style: italic;
-  font-weight: 700;
-  src: url('https://cdn.openai.com/common/fonts/openai-sans/OpenAISans-BoldItalic.woff2')
-    format('woff2');
-}
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
-  --font-sans: 'OpenAI Sans', Arial, Helvetica, sans-serif;
+  --foreground: #313a44;
+  --font-sans: "Inter", Arial, Helvetica, sans-serif;
+  --font-heading: "Plus Jakarta Sans", "Inter", Arial, Helvetica, sans-serif;
+  --color-primary: #d42525;
+  --color-secondary: #e3e7ed;
+  --color-accent: #2b52d4;
+  --shadow-soft: 0 8px 24px rgba(0, 0, 0, 0.08);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: 'OpenAI Sans', Arial, Helvetica, sans-serif;
+  --font-sans: "Inter", Arial, Helvetica, sans-serif;
   --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-sans);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
 }
 
 /* Ensure code blocks wrap and do not scroll horizontally */
@@ -108,6 +44,17 @@ pre {
 code {
   white-space: pre-wrap;
   word-break: break-word;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .logo-marquee-track {
