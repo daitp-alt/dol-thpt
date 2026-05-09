@@ -9,7 +9,7 @@ const copy = {
     metaTitle: "DOL THPT | Giải SGK, đề thi và practice",
     metaDescription:
       "DOL THPT là nền tảng học tập THPT với giải SGK, đề thi, practice cá nhân hóa và dashboard song ngữ VI/EN.",
-    nav: ["Giải SGK", "Đề thi", "Practice", "Dashboard"],
+    nav: ["Lớp 11", "THPTQG", "AI hỏi bài", "Dashboard"],
     auth: {
       signIn: "Đăng nhập",
       signedIn: "Đã đăng nhập",
@@ -62,7 +62,7 @@ const copy = {
     metaTitle: "DOL THPT | Textbook solutions, exams and practice",
     metaDescription:
       "DOL THPT is a high-school learning platform with textbook solutions, exam banks, personalized practice, and a bilingual VI/EN dashboard.",
-    nav: ["Solutions", "Exams", "Practice", "Dashboard"],
+    nav: ["Grade 11", "Graduation", "AI tutor", "Dashboard"],
     auth: {
       signIn: "Sign in",
       signedIn: "Signed in",
@@ -228,7 +228,7 @@ export default function DolThptHome() {
 
             <div className="hidden items-center gap-7 text-sm font-bold text-[#5F6872] lg:flex">
               {t.nav.map((label, index) => (
-                <a key={label} href={["#solutions", "#exams", "#practice", "#dashboard"][index]}>
+                <a key={label} href={["/lop-11/", "/thptqg/", "/ai/hoi-bai/", "/dashboard/"][index]}>
                   {label}
                 </a>
               ))}
@@ -271,10 +271,10 @@ export default function DolThptHome() {
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-8 text-[#5F6872]">{t.hero.body}</p>
               <div className="mt-8 flex flex-wrap gap-4">
-                <a className={primaryButton} href="#practice">
+                <a className={primaryButton} href="/diagnostic/">
                   {t.hero.primary}
                 </a>
-                <a className={secondaryButton} href="#dashboard">
+                <a className={secondaryButton} href="/dashboard/">
                   {t.hero.secondary}
                 </a>
               </div>
@@ -300,13 +300,17 @@ export default function DolThptHome() {
             </div>
             <div className="grid gap-4 lg:grid-cols-3">
               {t.pillars.map(([title, body], index) => (
-                <article key={title} className={card}>
+                <a
+                  key={title}
+                  className={card}
+                  href={["/lop-11/toan/canh-dieu/", "/thptqg/", "/ai/giai-bai-tap/"][index]}
+                >
                   <div className="grid h-12 w-12 place-items-center rounded-[20px] bg-[#E3E7ED] font-extrabold text-[#2B52D4]">
                     {index + 1}
                   </div>
                   <h3 className="mt-8 text-2xl font-extrabold text-[#313A44]">{title}</h3>
                   <p className="mt-3 leading-7 text-[#5F6872]">{body}</p>
-                </article>
+                </a>
               ))}
             </div>
           </section>
