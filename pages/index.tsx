@@ -9,7 +9,7 @@ const copy = {
     metaTitle: "DOL THPT | Giải SGK, đề thi và practice",
     metaDescription:
       "DOL THPT là nền tảng học tập THPT với giải SGK, đề thi, practice cá nhân hóa và dashboard song ngữ VI/EN.",
-    nav: ["Lớp 11", "THPTQG", "AI hỏi bài", "Dashboard"],
+    nav: ["Lớp 10", "Lớp 11", "Lớp 12"],
     auth: {
       signIn: "Đăng nhập",
       signedIn: "Đã đăng nhập",
@@ -22,7 +22,7 @@ const copy = {
       body:
         "DOL THPT gom giải SGK, ngân hàng đề thi và practice cá nhân hóa vào một dashboard sạch, dễ dùng cho học sinh THPT.",
       primary: "Bắt đầu luyện tập",
-      secondary: "Xem dashboard mẫu",
+      secondary: "Xem SGK mẫu",
     },
     metrics: [
       ["78%", "Tiến độ ôn tập"],
@@ -62,7 +62,7 @@ const copy = {
     metaTitle: "DOL THPT | Textbook solutions, exams and practice",
     metaDescription:
       "DOL THPT is a high-school learning platform with textbook solutions, exam banks, personalized practice, and a bilingual VI/EN dashboard.",
-    nav: ["Grade 11", "Graduation", "AI tutor", "Dashboard"],
+    nav: ["Grade 10", "Grade 11", "Grade 12"],
     auth: {
       signIn: "Sign in",
       signedIn: "Signed in",
@@ -75,7 +75,7 @@ const copy = {
       body:
         "DOL THPT brings textbook solutions, exam banks, and personalized practice into one clean dashboard for high-school students.",
       primary: "Start practice",
-      secondary: "View dashboard",
+      secondary: "View sample textbook",
     },
     metrics: [
       ["78%", "Study progress"],
@@ -228,7 +228,7 @@ export default function DolThptHome() {
 
             <div className="hidden items-center gap-7 text-sm font-bold text-[#5F6872] lg:flex">
               {t.nav.map((label, index) => (
-                <a key={label} href={["/lop-11/", "/thptqg/", "/ai/hoi-bai/", "/dashboard/"][index]}>
+                <a key={label} href={["/lop-10/", "/lop-11/", "/lop-12/"][index]}>
                   {label}
                 </a>
               ))}
@@ -271,10 +271,10 @@ export default function DolThptHome() {
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-8 text-[#5F6872]">{t.hero.body}</p>
               <div className="mt-8 flex flex-wrap gap-4">
-                <a className={primaryButton} href="/diagnostic/">
+                <a className={primaryButton} href="/lop-12/toan/sgk-kntt-tap-1/chuong-1/bai-1/trang-1/">
                   {t.hero.primary}
                 </a>
-                <a className={secondaryButton} href="/dashboard/">
+                <a className={secondaryButton} href="/lop-12/toan/sgk-kntt-tap-1/">
                   {t.hero.secondary}
                 </a>
               </div>
@@ -303,7 +303,7 @@ export default function DolThptHome() {
                 <a
                   key={title}
                   className={card}
-                  href={["/lop-11/toan/canh-dieu/", "/thptqg/", "/ai/giai-bai-tap/"][index]}
+                  href={["/lop-11/toan/sgk-cd-tap-1/", "/lop-12/toan/sgk-kntt-tap-1/chuong-1/", "/lop-12/toan/sgk-kntt-tap-1/chuong-1/bai-1/trang-1/"][index]}
                 >
                   <div className="grid h-12 w-12 place-items-center rounded-[20px] bg-[#E3E7ED] font-extrabold text-[#2B52D4]">
                     {index + 1}
